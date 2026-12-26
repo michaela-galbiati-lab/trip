@@ -37,3 +37,6 @@ Para publicar, use o comando de build `npm run build` e o diretório `build/`. N
 ## Escopo
 
 Protótipo demonstrativo, não um serviço comercial. Os conteúdos históricos não fazem parte desta versão.
+
+## Edição Sol e Patas
+Quatro cidades reais: São Paulo, Niterói, Amparo e Curitiba. Locais com referências municipais, roteiros sugeridos e valores hipotéticos, com cenários de despesas de um ou mais cães e exportação TXT local. Fotografias documentais licenciadas (originais, créditos, licenças e ajustes exibidos na interface e em Sobre). Nenhuma reserva ou cobrança real, nenhuma garantia das políticas atuais dos locais. A fotografia histórica de Niterói não indica permissão de cães na areia.
