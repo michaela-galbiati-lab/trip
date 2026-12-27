@@ -16,7 +16,7 @@
     "build": "react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
-    "postbuild": "node -e \"const fs=require('fs');for(const name of fs.readdirSync('build')) if(!['index.html','asset-manifest.json','static'].includes(name))fs.rmSync('build/'+name,{recursive:true,force:true});\""
+    "postbuild": "node -e \"const fs=require('fs');for(const name of fs.readdirSync('build')) if(!['index.html','asset-manifest.json','static','favicon.png'].includes(name))fs.rmSync('build/'+name,{recursive:true,force:true});\""
   },
   "eslintConfig": {
     "extends": [
